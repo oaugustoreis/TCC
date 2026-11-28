@@ -1,0 +1,244 @@
+{
+ "M2-intermediaria-r5": {
+  "tokens": 83069,
+  "nota": "",
+  "tool_uses": 34,
+  "duration_ms": 32849
+ },
+ "M2-intermediaria-r4": {
+  "tokens": 80344,
+  "nota": "",
+  "tool_uses": 26,
+  "duration_ms": 25434
+ },
+ "M1-intermediaria-r4": {
+  "tokens": 72012,
+  "nota": "",
+  "tool_uses": 22,
+  "duration_ms": 20465
+ },
+ "M2-modular-r2": {
+  "tokens": 77428,
+  "nota": "",
+  "tool_uses": 24,
+  "duration_ms": 25030
+ },
+ "M1-tradicional-r5": {
+  "tokens": 79355,
+  "nota": "",
+  "tool_uses": 32,
+  "duration_ms": 24672
+ },
+ "M3-tradicional-r5": {
+  "tokens": 77995,
+  "nota": "",
+  "tool_uses": 24,
+  "duration_ms": 21990
+ },
+ "M3-modular-r4": {
+  "tokens": 68456,
+  "nota": "usou Bash (grep) uma vez, contra a instrução",
+  "tool_uses": 15,
+  "duration_ms": 76266
+ },
+ "M3-tradicional-r3": {
+  "tokens": 83156,
+  "nota": "",
+  "tool_uses": 26,
+  "duration_ms": 27556
+ },
+ "M2-modular-r5": {
+  "tokens": 70464,
+  "nota": "",
+  "tool_uses": 19,
+  "duration_ms": 21322
+ },
+ "M3-intermediaria-r3": {
+  "tokens": 75570,
+  "tool_uses": 24,
+  "duration_ms": 23375
+ },
+ "M2-tradicional-r1": {
+  "tokens": 84170,
+  "tool_uses": 28,
+  "duration_ms": 30554
+ },
+ "M1-intermediaria-r2": {
+  "tokens": 71923,
+  "tool_uses": 22,
+  "duration_ms": 18950
+ },
+ "M1-modular-r2": {
+  "tokens": 63759,
+  "tool_uses": 7,
+  "duration_ms": 24507,
+  "nota": "usou Bash/grep contra a instrução"
+ },
+ "M2-tradicional-r3": {
+  "tokens": 83745,
+  "tool_uses": 27,
+  "duration_ms": 26955
+ },
+ "M3-tradicional-r2": {
+  "tokens": 83020,
+  "tool_uses": 26,
+  "duration_ms": 25059
+ },
+ "M2-intermediaria-r2": {
+  "tokens": 79702,
+  "tool_uses": 23,
+  "duration_ms": 23702,
+  "nota": "editou via script Python no Bash contra a instrução"
+ },
+ "M1-modular-r5": {
+  "tokens": 62303,
+  "tool_uses": 7,
+  "duration_ms": 16220
+ },
+ "M3-tradicional-r4": {
+  "tokens": 77741,
+  "tool_uses": 23,
+  "duration_ms": 21324
+ },
+ "M3-intermediaria-r1": {
+  "tokens": 80082,
+  "tool_uses": 25,
+  "duration_ms": 23247
+ },
+ "M3-modular-r3": {
+  "tokens": 69376,
+  "tool_uses": 17,
+  "duration_ms": 25576,
+  "nota": "usou Bash/grep contra a instrução"
+ },
+ "M2-intermediaria-r3": {
+  "tokens": 81563,
+  "tool_uses": 29,
+  "duration_ms": 26938
+ },
+ "M1-tradicional-r1": {
+  "tokens": 79454,
+  "tool_uses": 32,
+  "duration_ms": 25622
+ },
+ "M3-intermediaria-r4": {
+  "tokens": 68926,
+  "tool_uses": 12,
+  "duration_ms": 20076,
+  "nota": "usou Bash/grep contra a instrução"
+ },
+ "M1-modular-r4": {
+  "tokens": 71713,
+  "tool_uses": 22,
+  "duration_ms": 21373
+ },
+ "M2-intermediaria-r1": {
+  "tokens": 81740,
+  "tool_uses": 30,
+  "duration_ms": 29762,
+  "nota": "usou Bash (echo) contra a instrução"
+ },
+ "M3-intermediaria-r5": {
+  "tokens": 76109,
+  "tool_uses": 25,
+  "duration_ms": 23131
+ },
+ "M3-modular-r1": {
+  "tokens": 71749,
+  "tool_uses": 20,
+  "duration_ms": 21135
+ },
+ "M2-modular-r4": {
+  "tokens": 73964,
+  "tool_uses": 20,
+  "duration_ms": 20544
+ },
+ "M2-tradicional-r2": {
+  "tokens": 84165,
+  "tool_uses": 27,
+  "duration_ms": 29674
+ },
+ "M3-intermediaria-r2": {
+  "tokens": 80488,
+  "tool_uses": 25,
+  "duration_ms": 25046
+ },
+ "M1-intermediaria-r3": {
+  "tokens": 71799,
+  "tool_uses": 21,
+  "duration_ms": 19260
+ },
+ "M1-tradicional-r4": {
+  "tokens": 79372,
+  "tool_uses": 32,
+  "duration_ms": 25689
+ },
+ "M1-intermediaria-r5": {
+  "tokens": 71757,
+  "tool_uses": 21,
+  "duration_ms": 17246
+ },
+ "M3-tradicional-r1": {
+  "tokens": 82997,
+  "tool_uses": 26,
+  "duration_ms": 26047
+ },
+ "M1-intermediaria-r1": {
+  "tokens": 72119,
+  "tool_uses": 22,
+  "duration_ms": 19153
+ },
+ "M3-modular-r5": {
+  "tokens": 66384,
+  "tool_uses": 13,
+  "duration_ms": 69271,
+  "nota": "usou Bash/grep contra a instrução"
+ },
+ "M1-modular-r3": {
+  "tokens": 71672,
+  "tool_uses": 23,
+  "duration_ms": 18525
+ },
+ "M3-modular-r2": {
+  "tokens": 72556,
+  "tool_uses": 21,
+  "duration_ms": 87665,
+  "nota": "tentou grep no Bash (negado)"
+ },
+ "M2-tradicional-r5": {
+  "tokens": 83831,
+  "tool_uses": 26,
+  "duration_ms": 27728
+ },
+ "M2-modular-r1": {
+  "tokens": 75995,
+  "tool_uses": 20,
+  "duration_ms": 82110,
+  "nota": "tentou grep no Bash (negado)"
+ },
+ "M1-tradicional-r3": {
+  "tokens": 79375,
+  "tool_uses": 32,
+  "duration_ms": 24553
+ },
+ "M1-modular-r1": {
+  "tokens": 61008,
+  "tool_uses": 7,
+  "duration_ms": 15951
+ },
+ "M2-tradicional-r4": {
+  "tokens": 83873,
+  "tool_uses": 27,
+  "duration_ms": 27035
+ },
+ "M2-modular-r3": {
+  "tokens": 76217,
+  "tool_uses": 22,
+  "duration_ms": 21376
+ },
+ "M1-tradicional-r2": {
+  "tokens": 79404,
+  "tool_uses": 32,
+  "duration_ms": 25593
+ }
+}

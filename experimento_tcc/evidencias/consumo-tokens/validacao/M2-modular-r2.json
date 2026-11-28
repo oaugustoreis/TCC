@@ -1,0 +1,1 @@
+{"tarefa":"M2","suite":"modular","jornadas":15,"passam_com_api_correta":15,"falham_com_api_correta":[],"falham_com_api_mutante":8,"jornadas_que_detectam_mutante":["ct03","ct04","ct05","ct11","ct12","ct13","ct14","ct15"]}

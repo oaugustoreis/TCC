@@ -1,0 +1,35 @@
+diff -ruN /tmp/m/pristine/modular/use-cases/pedidos/getOrder.useCase.js /tmp/m3/runs/M3-modular-r3/modular/use-cases/pedidos/getOrder.useCase.js
+--- /tmp/m/pristine/modular/use-cases/pedidos/getOrder.useCase.js	2026-11-27 12:31:32.107803159 -0400
++++ /tmp/m3/runs/M3-modular-r3/modular/use-cases/pedidos/getOrder.useCase.js	2026-11-28 13:40:50.624505879 -0400
+@@ -17,6 +17,10 @@
+ }) {
+     const r = get(`${baseUrl}/orders/${orderId}`, { token });
+     const bodyLabel = stepPrefix ? `${stepPrefix} corpo` : "pedido corresponde";
++    const createdAtRule = (label) => ({
++        label,
++        predicate: (value) => typeof value === "string" && value.length > 0,
++    });
+     const resolvedStatus = status || (stepPrefix
+         ? { expected: 200, label: `${stepPrefix} status` }
+         : { expected: 200, label: "consulta 200" });
+@@ -52,6 +56,7 @@
+                 },
+                 total: { expected: expectedTotal, label: bodyLabel },
+                 status: { expected: expectedStatus, label: bodyLabel },
++                createdAt: createdAtRule(bodyLabel),
+             }
+             : {
+                 id: {
+@@ -63,10 +68,12 @@
+                 productId: { expected: expectedProductId, label: bodyLabel },
+                 quantity: { expected: expectedQuantity, label: bodyLabel },
+                 status: { expected: expectedStatus, label: bodyLabel },
++                createdAt: createdAtRule(bodyLabel),
+             })
+         : {
+             id: { expected: orderId, label: "pedido corresponde" },
+             status: { expected: expectedStatus, label: "status esperado" },
++            createdAt: createdAtRule("pedido corresponde"),
+         });
+     checkResponse(r, {
+         status: resolvedStatus,

@@ -1,0 +1,164 @@
+[
+ {
+  "suite": "tradicional",
+  "rep": 1,
+  "arquivos": 8,
+  "churn": 27,
+  "tokens": 83598,
+  "tool_uses": 25,
+  "duracao_s": 28,
+  "validacao": {
+   "tarefa": "M2",
+   "suite": "tradicional",
+   "jornadas": 15,
+   "passam_com_api_correta": 15,
+   "falham_com_api_correta": [],
+   "falham_com_api_mutante": 8,
+   "jornadas_que_detectam_mutante": [
+    "ct03",
+    "ct04",
+    "ct05",
+    "ct11",
+    "ct12",
+    "ct13",
+    "ct14",
+    "ct15"
+   ]
+  }
+ },
+ {
+  "suite": "tradicional",
+  "rep": 2,
+  "arquivos": 8,
+  "churn": 27,
+  "tokens": 79306,
+  "tool_uses": 25,
+  "duracao_s": 27,
+  "validacao": {
+   "tarefa": "M2",
+   "suite": "tradicional",
+   "jornadas": 15,
+   "passam_com_api_correta": 15,
+   "falham_com_api_correta": [],
+   "falham_com_api_mutante": 8,
+   "jornadas_que_detectam_mutante": [
+    "ct03",
+    "ct04",
+    "ct05",
+    "ct11",
+    "ct12",
+    "ct13",
+    "ct14",
+    "ct15"
+   ]
+  }
+ },
+ {
+  "suite": "tradicional",
+  "rep": 3,
+  "arquivos": 8,
+  "churn": 27,
+  "tokens": 83930,
+  "tool_uses": 27,
+  "duracao_s": 32,
+  "validacao": {
+   "tarefa": "M2",
+   "suite": "tradicional",
+   "jornadas": 15,
+   "passam_com_api_correta": 15,
+   "falham_com_api_correta": [],
+   "falham_com_api_mutante": 8,
+   "jornadas_que_detectam_mutante": [
+    "ct03",
+    "ct04",
+    "ct05",
+    "ct11",
+    "ct12",
+    "ct13",
+    "ct14",
+    "ct15"
+   ]
+  }
+ },
+ {
+  "suite": "modular",
+  "rep": 1,
+  "arquivos": 1,
+  "churn": 5,
+  "tokens": 68179,
+  "tool_uses": 16,
+  "duracao_s": 18,
+  "validacao": {
+   "tarefa": "M2",
+   "suite": "modular",
+   "jornadas": 15,
+   "passam_com_api_correta": 15,
+   "falham_com_api_correta": [],
+   "falham_com_api_mutante": 8,
+   "jornadas_que_detectam_mutante": [
+    "ct03",
+    "ct04",
+    "ct05",
+    "ct11",
+    "ct12",
+    "ct13",
+    "ct14",
+    "ct15"
+   ]
+  }
+ },
+ {
+  "suite": "modular",
+  "rep": 2,
+  "arquivos": 1,
+  "churn": 7,
+  "tokens": 68509,
+  "tool_uses": 16,
+  "duracao_s": 21,
+  "validacao": {
+   "tarefa": "M2",
+   "suite": "modular",
+   "jornadas": 15,
+   "passam_com_api_correta": 15,
+   "falham_com_api_correta": [],
+   "falham_com_api_mutante": 8,
+   "jornadas_que_detectam_mutante": [
+    "ct03",
+    "ct04",
+    "ct05",
+    "ct11",
+    "ct12",
+    "ct13",
+    "ct14",
+    "ct15"
+   ]
+  }
+ },
+ {
+  "suite": "modular",
+  "rep": 3,
+  "arquivos": 1,
+  "churn": 6,
+  "tokens": 68378,
+  "tool_uses": 16,
+  "duracao_s": 22,
+  "validacao": {
+   "tarefa": "M2",
+   "suite": "modular",
+   "jornadas": 15,
+   "passam_com_api_correta": 15,
+   "falham_com_api_correta": [],
+   "falham_com_api_mutante": 8,
+   "jornadas_que_detectam_mutante": [
+    "ct03",
+    "ct04",
+    "ct05",
+    "ct11",
+    "ct12",
+    "ct13",
+    "ct14",
+    "ct15"
+   ]
+  }
+ }
+]

@@ -1,0 +1,91 @@
+diff -ruN /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js
+--- /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js	2026-11-27 12:31:32.108170591 -0400
++++ /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js	2026-11-28 13:37:32.540498795 -0400
+@@ -11,7 +11,7 @@
+     status,
+     fields,
+ }) {
+-    const r = post(`${baseUrl}/orders`, orderPayload, { token });
++    const r = post(`${baseUrl}/orders`, { ...orderPayload, currency: "BRL" }, { token });
+     const bodyLabel = stepPrefix ? `${stepPrefix} corpo` : "pedido criado";
+     const resolvedStatus = status || (stepPrefix
+         ? { expected: 201, label: `${stepPrefix} status` }
+@@ -43,16 +43,19 @@
+                         ),
+                 },
+                 total: { expected: expectedTotal, label: bodyLabel },
++                currency: { expected: "BRL", label: bodyLabel },
+             }
+             : {
+                 id: { type: "string", minLength: 1, label: bodyLabel },
+                 productId: { expected: orderPayload.productId, label: bodyLabel },
+                 quantity: { expected: orderPayload.quantity, label: bodyLabel },
++                currency: { expected: "BRL", label: bodyLabel },
+                 status: { expected: "created", label: bodyLabel },
+             })
+         : {
+             id: { type: "string", label: "pedido criado" },
+             status: { expected: "created", label: "pedido criado" },
++            currency: { expected: "BRL", label: "pedido criado" },
+         });
+     checkResponse(r, {
+         status: resolvedStatus,
+diff -ruN /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/getOrder.useCase.js /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/getOrder.useCase.js
+--- /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/getOrder.useCase.js	2026-11-27 12:31:32.108142723 -0400
++++ /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/getOrder.useCase.js	2026-11-28 13:37:35.696498907 -0400
+@@ -51,6 +51,7 @@
+                         ),
+                 },
+                 total: { expected: expectedTotal, label: bodyLabel },
++                currency: { expected: "BRL", label: bodyLabel },
+                 status: { expected: expectedStatus, label: bodyLabel },
+             }
+             : {
+@@ -62,10 +63,12 @@
+                 },
+                 productId: { expected: expectedProductId, label: bodyLabel },
+                 quantity: { expected: expectedQuantity, label: bodyLabel },
++                currency: { expected: "BRL", label: bodyLabel },
+                 status: { expected: expectedStatus, label: bodyLabel },
+             })
+         : {
+             id: { expected: orderId, label: "pedido corresponde" },
++            currency: { expected: "BRL", label: "pedido corresponde" },
+             status: { expected: expectedStatus, label: "status esperado" },
+         });
+     checkResponse(r, {
+diff -ruN /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/listOrders.useCase.js /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/listOrders.useCase.js
+--- /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/listOrders.useCase.js	2026-11-27 12:31:32.108112063 -0400
++++ /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/listOrders.useCase.js	2026-11-28 13:37:39.452499042 -0400
+@@ -31,6 +31,7 @@
+                 items[0].id === expectedOrderId &&
+                 items[0].productId === expectedProductId &&
+                 items[0].quantity === expectedQuantity &&
++                items[0].currency === "BRL" &&
+                 items[0].status === (orderStatus || "created"),
+         },
+     };
+diff -ruN /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/updateOrder.useCase.js /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/updateOrder.useCase.js
+--- /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/updateOrder.useCase.js	2026-11-27 12:31:32.108082008 -0400
++++ /tmp/m3/runs/M2-intermediaria-r5/intermediaria/lib/use-cases/pedidos/updateOrder.useCase.js	2026-11-28 13:37:38.700499015 -0400
+@@ -55,6 +55,7 @@
+                         ),
+                 },
+                 total: { expected: expectedTotal, label: bodyLabel },
++                currency: { expected: "BRL", label: bodyLabel },
+                 status: { expected: status, label: bodyLabel },
+             }
+             : {
+@@ -66,10 +67,12 @@
+                 },
+                 productId: { expected: expectedProductId, label: bodyLabel },
+                 quantity: { expected: expectedQuantity, label: bodyLabel },
++                currency: { expected: "BRL", label: bodyLabel },
+                 status: { expected: status, label: bodyLabel },
+             })
+         : {
+             status: { expected: status, label: "status confirmado" },
++            currency: { expected: "BRL", label: "status confirmado" },
+         });
+     checkResponse(r, {
+         status: resolvedStatus,

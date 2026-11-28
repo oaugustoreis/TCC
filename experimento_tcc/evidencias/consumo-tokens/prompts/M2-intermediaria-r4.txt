@@ -1,0 +1,44 @@
+Você trabalha em uma suíte de testes de carga em k6 localizada em `/tmp/m3/runs/M2-intermediaria-r4/intermediaria/`. A suíte testa uma API REST local (código em `/tmp/m3/runs/M2-intermediaria-r4/api/`; módulo compartilhado de configuração em `/tmp/m3/runs/M2-intermediaria-r4/shared/`). Não altere nada fora de `/tmp/m3/runs/M2-intermediaria-r4/intermediaria/`. Implemente a mudança abaixo na suíte, mantendo todas as jornadas funcionando e com os mesmos checks que já possuem. Descubra por conta própria quais arquivos precisam mudar. Você só pode ler e editar arquivos dentro de `/tmp/m3/runs/M2-intermediaria-r4`; não execute comandos (use apenas as ferramentas de leitura e edição de arquivos; não há ferramenta de listagem de pastas, então a listagem completa de arquivos da cópia está abaixo, relativa a `/tmp/m3/runs/M2-intermediaria-r4/`). Ao terminar, descreva em poucas linhas o que alterou.
+
+M2: A API passa a exigir `currency: "BRL"` no payload de `POST /orders` e a retornar `currency: "BRL"` no pedido criado. Todas as jornadas que criam pedidos devem enviar e validar `currency === "BRL"`.
+
+Arquivos da cópia:
+api/e1.contract.test.js
+api/e2.contract.test.js
+api/e3.contract.test.js
+api/e4.contract.test.js
+api/server.js
+api/server.test.js
+intermediaria/ct01.js
+intermediaria/ct02.js
+intermediaria/ct03.js
+intermediaria/ct04.js
+intermediaria/ct05.js
+intermediaria/ct06.js
+intermediaria/ct07.js
+intermediaria/ct08.js
+intermediaria/ct09.js
+intermediaria/ct10.js
+intermediaria/ct11.js
+intermediaria/ct12.js
+intermediaria/ct13.js
+intermediaria/ct14.js
+intermediaria/ct15.js
+intermediaria/lib/helpers/checks/checks.js
+intermediaria/lib/helpers/http/http.js
+intermediaria/lib/use-cases/autenticacao/login.useCase.js
+intermediaria/lib/use-cases/carrinho/addCartItem.useCase.js
+intermediaria/lib/use-cases/carrinho/createCart.useCase.js
+intermediaria/lib/use-cases/carrinho/getCart.useCase.js
+intermediaria/lib/use-cases/carrinho/removeCartItem.useCase.js
+intermediaria/lib/use-cases/carrinho/updateCartItem.useCase.js
+intermediaria/lib/use-cases/catalogo/getProduct.useCase.js
+intermediaria/lib/use-cases/catalogo/getProductStock.useCase.js
+intermediaria/lib/use-cases/catalogo/listProducts.useCase.js
+intermediaria/lib/use-cases/pagamentos/createPayment.useCase.js
+intermediaria/lib/use-cases/pagamentos/getPayment.useCase.js
+intermediaria/lib/use-cases/pedidos/createOrder.useCase.js
+intermediaria/lib/use-cases/pedidos/getOrder.useCase.js
+intermediaria/lib/use-cases/pedidos/listOrders.useCase.js
+intermediaria/lib/use-cases/pedidos/updateOrder.useCase.js
+shared/config.js

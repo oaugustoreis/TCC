@@ -1,0 +1,26 @@
+diff -ruN /tmp/m/pristine/modular/use-cases/pedidos/getOrder.useCase.js /tmp/m3/runs/M3-modular-r5/modular/use-cases/pedidos/getOrder.useCase.js
+--- /tmp/m/pristine/modular/use-cases/pedidos/getOrder.useCase.js	2026-11-27 12:31:32.107803159 -0400
++++ /tmp/m3/runs/M3-modular-r5/modular/use-cases/pedidos/getOrder.useCase.js	2026-11-28 13:42:20.292509085 -0400
+@@ -35,6 +35,7 @@
+                     expected: expectedCartId,
+                     label: bodyLabel,
+                 },
++                createdAt: { type: "string", minLength: 1, label: bodyLabel },
+                 items: {
+                     type: "array",
+                     label: bodyLabel,
+@@ -60,12 +61,14 @@
+                     expected: orderId,
+                     label: bodyLabel,
+                 },
++                createdAt: { type: "string", minLength: 1, label: bodyLabel },
+                 productId: { expected: expectedProductId, label: bodyLabel },
+                 quantity: { expected: expectedQuantity, label: bodyLabel },
+                 status: { expected: expectedStatus, label: bodyLabel },
+             })
+         : {
+             id: { expected: orderId, label: "pedido corresponde" },
++            createdAt: { type: "string", minLength: 1, label: "pedido corresponde" },
+             status: { expected: expectedStatus, label: "status esperado" },
+         });
+     checkResponse(r, {

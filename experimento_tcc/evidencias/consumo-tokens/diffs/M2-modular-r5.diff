@@ -1,0 +1,39 @@
+diff -ruN /tmp/m/pristine/modular/use-cases/pedidos/createOrder.useCase.js /tmp/m3/runs/M2-modular-r5/modular/use-cases/pedidos/createOrder.useCase.js
+--- /tmp/m/pristine/modular/use-cases/pedidos/createOrder.useCase.js	2026-11-27 12:31:32.107775933 -0400
++++ /tmp/m3/runs/M2-modular-r5/modular/use-cases/pedidos/createOrder.useCase.js	2026-11-28 13:37:35.488498900 -0400
+@@ -1,6 +1,8 @@
+ import { post } from "../../helpers/http/http.js";
+ import { checkResponse } from "../../helpers/checks/checks.js";
+ 
++const ORDER_CURRENCY = "BRL";
++
+ export function createOrder({
+     baseUrl,
+     token,
+@@ -11,7 +13,8 @@
+     status,
+     fields,
+ }) {
+-    const r = post(`${baseUrl}/orders`, orderPayload, { token });
++    const payload = { ...orderPayload, currency: ORDER_CURRENCY };
++    const r = post(`${baseUrl}/orders`, payload, { token });
+     const bodyLabel = stepPrefix ? `${stepPrefix} corpo` : "pedido criado";
+     const resolvedStatus = status || (stepPrefix
+         ? { expected: 201, label: `${stepPrefix} status` }
+@@ -54,9 +57,15 @@
+             id: { type: "string", label: "pedido criado" },
+             status: { expected: "created", label: "pedido criado" },
+         });
++    const currencyLabel = resolvedFields.status
++        ? resolvedFields.status.label
++        : bodyLabel;
+     checkResponse(r, {
+         status: resolvedStatus,
+-        fields: resolvedFields,
++        fields: {
++            ...resolvedFields,
++            currency: { expected: ORDER_CURRENCY, label: currencyLabel },
++        },
+     });
+     return r;
+ }

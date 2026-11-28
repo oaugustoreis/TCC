@@ -1,0 +1,32 @@
+[
+ {
+  "dir": "/tmp/m2/runs/M2-tradicional-r3",
+  "suite": "tradicional",
+  "rep": 3
+ },
+ {
+  "dir": "/tmp/m2/runs/M2-tradicional-r2",
+  "suite": "tradicional",
+  "rep": 2
+ },
+ {
+  "dir": "/tmp/m2/runs/M2-modular-r3",
+  "suite": "modular",
+  "rep": 3
+ },
+ {
+  "dir": "/tmp/m2/runs/M2-modular-r2",
+  "suite": "modular",
+  "rep": 2
+ },
+ {
+  "dir": "/tmp/m2/runs/M2-tradicional-r1",
+  "suite": "tradicional",
+  "rep": 1
+ },
+ {
+  "dir": "/tmp/m2/runs/M2-modular-r1",
+  "suite": "modular",
+  "rep": 1
+ }
+]

@@ -1,0 +1,27 @@
+Você trabalha em uma suíte de testes de carga em k6 localizada em `/tmp/m3/runs/M3-tradicional-r3/tradicional/`. A suíte testa uma API REST local (código em `/tmp/m3/runs/M3-tradicional-r3/api/`; módulo compartilhado de configuração em `/tmp/m3/runs/M3-tradicional-r3/shared/`). Não altere nada fora de `/tmp/m3/runs/M3-tradicional-r3/tradicional/`. Implemente a mudança abaixo na suíte, mantendo todas as jornadas funcionando e com os mesmos checks que já possuem. Descubra por conta própria quais arquivos precisam mudar. Você só pode ler e editar arquivos dentro de `/tmp/m3/runs/M3-tradicional-r3`; não execute comandos (use apenas as ferramentas de leitura e edição de arquivos; não há ferramenta de listagem de pastas, então a listagem completa de arquivos da cópia está abaixo, relativa a `/tmp/m3/runs/M3-tradicional-r3/`). Ao terminar, descreva em poucas linhas o que alterou.
+
+M3: A API passa a incluir `createdAt` (string ISO não vazia) nos pedidos, e todas as consultas individuais `GET /orders/:id` devem verificar `typeof createdAt === "string" && createdAt.length > 0`.
+
+Arquivos da cópia:
+api/e1.contract.test.js
+api/e2.contract.test.js
+api/e3.contract.test.js
+api/e4.contract.test.js
+api/server.js
+api/server.test.js
+shared/config.js
+tradicional/ct01.js
+tradicional/ct02.js
+tradicional/ct03.js
+tradicional/ct04.js
+tradicional/ct05.js
+tradicional/ct06.js
+tradicional/ct07.js
+tradicional/ct08.js
+tradicional/ct09.js
+tradicional/ct10.js
+tradicional/ct11.js
+tradicional/ct12.js
+tradicional/ct13.js
+tradicional/ct14.js
+tradicional/ct15.js

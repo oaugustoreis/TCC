@@ -1,0 +1,42 @@
+diff -ruN /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js /tmp/m3/runs/M2-intermediaria-r1/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js
+--- /tmp/m/pristine/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js	2026-11-27 12:31:32.108170591 -0400
++++ /tmp/m3/runs/M2-intermediaria-r1/intermediaria/lib/use-cases/pedidos/createOrder.useCase.js	2026-11-28 13:40:59.200506185 -0400
+@@ -1,6 +1,8 @@
+ import { post } from "../../helpers/http/http.js";
+ import { checkResponse } from "../../helpers/checks/checks.js";
+ 
++const CURRENCY = "BRL";
++
+ export function createOrder({
+     baseUrl,
+     token,
+@@ -11,7 +13,7 @@
+     status,
+     fields,
+ }) {
+-    const r = post(`${baseUrl}/orders`, orderPayload, { token });
++    const r = post(`${baseUrl}/orders`, { ...orderPayload, currency: CURRENCY }, { token });
+     const bodyLabel = stepPrefix ? `${stepPrefix} corpo` : "pedido criado";
+     const resolvedStatus = status || (stepPrefix
+         ? { expected: 201, label: `${stepPrefix} status` }
+@@ -27,6 +29,7 @@
+                     label: bodyLabel,
+                 },
+                 status: { expected: "created", label: bodyLabel },
++                currency: { expected: CURRENCY, label: bodyLabel },
+                 items: {
+                     type: "array",
+                     label: bodyLabel,
+@@ -49,10 +52,12 @@
+                 productId: { expected: orderPayload.productId, label: bodyLabel },
+                 quantity: { expected: orderPayload.quantity, label: bodyLabel },
+                 status: { expected: "created", label: bodyLabel },
++                currency: { expected: CURRENCY, label: bodyLabel },
+             })
+         : {
+             id: { type: "string", label: "pedido criado" },
+             status: { expected: "created", label: "pedido criado" },
++            currency: { expected: CURRENCY, label: "pedido criado" },
+         });
+     checkResponse(r, {
+         status: resolvedStatus,

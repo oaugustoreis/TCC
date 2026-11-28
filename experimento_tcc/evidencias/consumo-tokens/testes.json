@@ -1,0 +1,38 @@
+{
+ "M1_modular_vs_tradicional": {
+  "razao": 0.8032629921259843,
+  "p": 0.007936507936507936
+ },
+ "M1_modular_vs_intermediaria": {
+  "razao": 0.8864897181708216,
+  "p": 0.007936507936507936
+ },
+ "M1_intermediaria_vs_tradicional": {
+  "razao": 0.9061165354330709,
+  "p": 0.007936507936507936
+ },
+ "M2_modular_vs_tradicional": {
+  "razao": 0.906072275941006,
+  "p": 0.007936507936507936
+ },
+ "M2_modular_vs_intermediaria": {
+  "razao": 0.9317337518237436,
+  "p": 0.007936507936507936
+ },
+ "M2_intermediaria_vs_tradicional": {
+  "razao": 0.9724583596628236,
+  "p": 0.007936507936507936
+ },
+ "M3_modular_vs_tradicional": {
+  "razao": 0.8358856344205212,
+  "p": 0.007936507936507936
+ },
+ "M3_modular_vs_intermediaria": {
+  "razao": 0.9115347724973394,
+  "p": 0.05555555555555555
+ },
+ "M3_intermediaria_vs_tradicional": {
+  "razao": 0.917009048519826,
+  "p": 0.09523809523809523
+ }
+}

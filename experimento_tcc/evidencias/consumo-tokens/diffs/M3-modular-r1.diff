@@ -1,0 +1,39 @@
+diff -ruN /tmp/m/pristine/modular/use-cases/pedidos/getOrder.useCase.js /tmp/m3/runs/M3-modular-r1/modular/use-cases/pedidos/getOrder.useCase.js
+--- /tmp/m/pristine/modular/use-cases/pedidos/getOrder.useCase.js	2026-11-27 12:31:32.107803159 -0400
++++ /tmp/m3/runs/M3-modular-r1/modular/use-cases/pedidos/getOrder.useCase.js	2026-11-28 13:40:53.184505970 -0400
+@@ -1,6 +1,14 @@
+ import { get } from "../../helpers/http/http.js";
+ import { checkResponse } from "../../helpers/checks/checks.js";
+ 
++// createdAt deve ser string ISO não vazia; agrupado no mesmo check do corpo.
++function createdAtRule(label) {
++    return {
++        label,
++        predicate: (value) => typeof value === "string" && value.length > 0,
++    };
++}
++
+ export function getOrder({
+     baseUrl,
+     token,
+@@ -52,6 +60,7 @@
+                 },
+                 total: { expected: expectedTotal, label: bodyLabel },
+                 status: { expected: expectedStatus, label: bodyLabel },
++                createdAt: createdAtRule(bodyLabel),
+             }
+             : {
+                 id: {
+@@ -63,10 +72,12 @@
+                 productId: { expected: expectedProductId, label: bodyLabel },
+                 quantity: { expected: expectedQuantity, label: bodyLabel },
+                 status: { expected: expectedStatus, label: bodyLabel },
++                createdAt: createdAtRule(bodyLabel),
+             })
+         : {
+             id: { expected: orderId, label: "pedido corresponde" },
+             status: { expected: expectedStatus, label: "status esperado" },
++            createdAt: createdAtRule("pedido corresponde"),
+         });
+     checkResponse(r, {
+         status: resolvedStatus,
